@@ -1,5 +1,9 @@
 # 公審
 
+本小說採用「創用 CC 姓名標示 4.0 國際授權條款」。任何人可以分享或改作，
+但必須標示原作者 frederick623。
+授權條款：[Creative Commons Attribution 4.0 International](../LICENSE)
+
 情節與設定以 [plans.md](plans.md) 為準。
 
 小說分章：
