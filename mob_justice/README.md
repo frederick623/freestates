@@ -1,5 +1,7 @@
 # 公審
 
+情節與設定以 [plans.md](plans.md) 為準。
+
 小說分章：
 
 1. [附近的人](01-nearby-people.md)
@@ -11,6 +13,6 @@
 7. [翻供](07-recantation.md)
 8. [三天之前](08-three-days-earlier.md)
 9. [七十二小時](09-seventy-two-hours.md)
-10. [真正的我](10-the-real-me.md)
-11. [還柙](11-remand.md)
+10. [公審](10-public-trial.md)
+11. [麥茶](11-barley-tea.md)
 12. [尾聲](12-epilogue.md)
