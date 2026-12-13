@@ -4,7 +4,7 @@
 但必須標示原作者 frederick623。
 授權條款：[Creative Commons Attribution 4.0 International](../LICENSE)
 
-情節與設定以 [plans.md](plans.md) 為準。
+共用世界觀以[根目錄的 plans.md](../plans.md) 為準；本篇情節、人物及《公審法》以[本目錄的 plans.md](plans.md) 為準。
 
 小說分章：
 
